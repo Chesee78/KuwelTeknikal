@@ -1,0 +1,1 @@
+- [ ] Update genre-detail.blade.php to use CSS classes from style.css and add dummy data for game cards to resemble the game page layout.
